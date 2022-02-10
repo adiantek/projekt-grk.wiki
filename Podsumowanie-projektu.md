@@ -1,6 +1,6 @@
 kamera:
-
-
+- 3 osobowa, podpięta pod sterowaną łódź podwodną, z opcją rotacji wokół łodzi
+kontroler:
 
 mgła:
 - zrobiona w post processingu
