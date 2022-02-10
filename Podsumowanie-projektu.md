@@ -34,7 +34,10 @@ generowanie terenu:
 - każdy chunk ma swój osobny seed, co powoduje, że po odładowaniu i zaladowaniu ponownie rośliny będą w tym samym miejscu
 
 water caustics:
-- nwm co tu mówić, no są zrobione i wyglądają fajnie XD
+- symulacja fal morskich przy użyciu fal Gerstnera
+- wykorzystanie mapy środowiska
+- kaustyki obliczane techniką śledzenia promieni świetlnych
+- wykorzystanie blura
 
 shadow maps:
 - osobno jest render (i osobne jest frustum) renderujące tylko to, co ma rzucić cień
@@ -52,6 +55,19 @@ realistic swimming motion:
 - jest na roślinach i rybach na poziomie shadera
 
 ------
+
+silnik fizyczny physx:
+- zintegrowanie w projekcie silnika fizycznego physx od Nvidii
+- ryby robot oraz podłoże są obiektami fizycznymi w silniku
+- obiekty dynamiczne wykorzystują AABB
+- podłoże jest zaimplementowane jako mapa wysokości (Height Field)
+- wykorzystanie raycastów do łapania dynamicznych obiektów
+- wykorzystanie sweep do łapania wielu dynamicznych obiektów na raz
+- możliwość umieszczania w świecie różnych kształtów jako obiekty dynamiczne i statyczne
+- możliwość usuwania wcześniej położonych obiektów
+- zawieszanie symulacji obiektów znajdujących się daleko od użytkownika i wznawianie gdy ponownie znajdą się blisko
+- uproszczona symulacja fizyki wody: uproszczona siła wyporu oraz opór powietrza i wody
+- podświetlania obiektów na które celuje użytkownik
 
 kamera:
 - 3 osobowa, podpięta pod sterowaną łódź podwodną, z opcją rotacji wokół łodzi
