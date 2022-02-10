@@ -1,3 +1,7 @@
+kamera:
+
+
+
 mgła:
 - zrobiona w post processingu
 - zmienia kolor oraz gęstość w zależności od wysokości Y (im niżej dna - tym ciemniej i gęściej)
