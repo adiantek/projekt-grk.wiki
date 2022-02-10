@@ -1,6 +1,6 @@
 mgła:
 - zrobiona w post processingu
-- zmienia kolor w zależności od wysokości Y (im niżej dna - tym ciemniej)
+- zmienia kolor oraz gęstość w zależności od wysokości Y (im niżej dna - tym ciemniej i gęściej)
 - użyta funkcja eksponencjalna, a nie liniowa
 
 pływające ryby:
