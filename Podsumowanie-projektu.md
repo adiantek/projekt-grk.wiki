@@ -25,6 +25,7 @@ sterowana łódź podwodna:
 - wszystkie animacje zrobione ręcznie na CPU (nie są użyte żadne gotowe "key-animations")
 - robocik pobiera ze świata wysokość, która liczona jest na współrzędnych barycentrycznych
 - dobrze utrzymuje szybkość chodzenia niezależnie od tego, czy jest 1000 FPS czy 10 FPS
+- Inverse Kinematics na nogach, dzięki czemu robot dostosowuje się w pełni do terenu
 
 ukształtowanie terenu:
 - rośliny rysowane za pomocą glDrawArraysInstanced (macierze przekazywane przez wielką jedną teksturę)
