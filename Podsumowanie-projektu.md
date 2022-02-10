@@ -1,0 +1,51 @@
+mgła:
+- zrobiona w post processingu
+- zmienia kolor w zależności od wysokości Y (im niżej dna - tym ciemniej)
+- użyta funkcja eksponencjalna, a nie liniowa
+
+pływające ryby:
+- pływają razem
+- mają AI
+- da się je łapać (dostają efekt glow po najechaniu na nich myszką)
+- mają swimming motion na poziomie shadera
+
+skybox:
+- przesuwa się razem z kamerą
+- jest zrobiony jako tekstura typu CUBEMAP
+- rysowany za pomocą 14 wierzchołków GL_TRIANGLE_STRIP (kostka Q_3 ma ścieżkę Hamiltona)
+- jest ładny
+
+sterowana łódź podwodna:
+- ma kości na GPU (przekazywane są macierze do shadera i na GPU są wszystkie obliczenia)
+- wszystkie animacje zrobione ręcznie na CPU (nie są użyte żadne gotowe "key-animations")
+- robocik pobiera ze świata wysokość, która liczona jest na współrzędnych barycentrycznych
+- dobrze utrzymuje szybkość chodzenia niezależnie od tego, czy jest 1000 FPS czy 10 FPS
+
+ukształtowanie terenu:
+- rośliny rysowane za pomocą glDrawArraysInstanced (macierze przekazywane przez wielką jedną teksturę)
+- frustum powoduje, że nie są rysowane chunki, które są poza obszarem kamery (sprawdzane po AABB chunku)
+- również mają swimming motion
+
+generowanie terenu:
+- szum zaimplementowany na GPU (dane pobierane asynchronicznie za pomocą glFenceSync)
+- są 3 różne tekstury terenu - nad poziomem trawa, potem piasek, potem jakiś inny rodzaj ziemi
+- teren nieskończony, odładowanie i ładowanie chunków jest gdy się poruszamy od najbliższych do najdalszych
+- każdy chunk ma swój osobny seed, co powoduje, że po odładowaniu i zaladowaniu ponownie rośliny będą w tym samym miejscu
+
+water caustics:
+- nwm co tu mówić, no są zrobione i wyglądają fajnie XD
+
+shadow maps:
+- osobno jest render (i osobne jest frustum) renderujące tylko to, co ma rzucić cień
+- chunki przyjmują cień i renderują
+- cienie liczone są co 0,032 sek (w celu optymalizacji - nie ma sensu kalkulować cienie co klatkę)
+
+parallax mapping:
+- jest na chunkach, każda tekstura ma height mapę, normal mapping, ambient, itd.
+- widać to szczególnie na kostce, że to działa
+
+boids:
+- zaimplementowane przy pomocy physx na rybach
+
+realistic swimming motion:
+- jest na roślinach i rybach na poziomie shadera
