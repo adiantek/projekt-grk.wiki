@@ -55,3 +55,15 @@ boids:
 
 realistic swimming motion:
 - jest na roślinach i rybach na poziomie shadera
+
+------
+
+resource loader:
+- zrobiony został loader, który wczytuje max X obrazków/shaderów na ramkę tak, aby uniknąć efektu "Brak odpowiedzi"
+- wczytuje poprawnie pliki PNG z 16-bitowymi kolorami (rgb48 np. albo r16)
+- wszystkie uniformy są pobierane raz, dzięki czemu nie ma żadnych synchronicznych odwołań do GPU
+
+OpenGL:
+- testowane wszystko z włączonym glDebugMessage (brak jakichkolwiek warningów)
+- wykonwywane profilowanie za pomocą NVIDIA Nsight Graphics w celu osiągnięcia jak najlepszej wydajności (ale nie pogarszając na jakości)
+- cross-platform (działa na Linux, w przeglądarce, Windows)
