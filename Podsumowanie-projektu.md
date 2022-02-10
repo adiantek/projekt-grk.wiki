@@ -1,8 +1,3 @@
-kamera:
-- 3 osobowa, podpięta pod sterowaną łódź podwodną, z opcją rotacji wokół łodzi
-
-kontroler:
-
 mgła:
 - zrobiona w post processingu
 - zmienia kolor oraz gęstość w zależności od wysokości Y (im niżej dna - tym ciemniej i gęściej)
@@ -57,6 +52,12 @@ realistic swimming motion:
 - jest na roślinach i rybach na poziomie shadera
 
 ------
+
+kamera:
+- 3 osobowa, podpięta pod sterowaną łódź podwodną, z opcją rotacji wokół łodzi
+
+kontroler:
+- TODO
 
 resource loader:
 - zrobiony został loader, który wczytuje max X obrazków/shaderów na ramkę tak, aby uniknąć efektu "Brak odpowiedzi"
