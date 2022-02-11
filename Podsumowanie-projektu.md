@@ -72,6 +72,7 @@ silnik fizyczny physx:
 
 kamera:
 - 3 osobowa, podpięta pod sterowaną łódź podwodną, z opcją rotacji wokół łodzi
+- kamera koliduje z obiektami i przybliża się do robota aby uniknąć wejścia w obiekt
 
 kontroler:
 - dziala dobrze też niezależnie od liczby FPS
