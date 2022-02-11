@@ -45,6 +45,13 @@ shadow maps:
 - chunki przyjmują cień i renderują
 - cienie liczone są co 0,032 sek (w celu optymalizacji - nie ma sensu kalkulować cienie co klatkę)
 
+modele:
+- częściowo pobrane z internetu, częściowo wykonane samodzielnie
+- do robota dołożone kości, plus wyposażenie go w śmigła
+- kamienie i trawa robione samodzielnie przy użyciu smart materials
+- dorabiane tektury - albedo/normal/height/ao
+- redukowanie liczby wierzchołków pobranych modeli
+
 parallax mapping:
 - jest na chunkach, każda tekstura ma height mapę, normal mapping, ambient, itd.
 - widać to szczególnie na kostce, że to działa
