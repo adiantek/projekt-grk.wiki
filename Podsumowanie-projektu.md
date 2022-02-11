@@ -74,7 +74,7 @@ kamera:
 - 3 osobowa, podpięta pod sterowaną łódź podwodną, z opcją rotacji wokół łodzi
 
 kontroler:
-- TODO
+- dziala dobrze też niezależnie od liczby FPS
 
 resource loader:
 - zrobiony został loader, który wczytuje max X obrazków/shaderów na ramkę tak, aby uniknąć efektu "Brak odpowiedzi"
