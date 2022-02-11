@@ -5,7 +5,8 @@ mgła:
 
 pływające ryby:
 - pływają razem
-- mają AI
+- algorytm boids
+- ruch oparty na fizyce
 - da się je łapać (dostają efekt glow po najechaniu na nich myszką)
 - mają swimming motion na poziomie shadera
 
