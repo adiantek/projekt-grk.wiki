@@ -84,3 +84,6 @@ OpenGL:
 - testowane wszystko z włączonym glDebugMessage (brak jakichkolwiek warningów)
 - wykonwywane profilowanie za pomocą NVIDIA Nsight Graphics w celu osiągnięcia jak najlepszej wydajności (ale nie pogarszając na jakości)
 - cross-platform (działa na Linux, w przeglądarce, Windows)
+
+OpenAL:
+- użyliśmy OpenAL do dźwięku przestrzennego - otwierając skrzynkę słychać, z której strony jest skrzynka
